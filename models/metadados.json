@@ -1,0 +1,58 @@
+{
+  "incluir_taxas": false,
+  "colunas_entrada": [
+    "area",
+    "rooms",
+    "bathroom",
+    "parking_spaces",
+    "floor",
+    "city",
+    "animal",
+    "furniture"
+  ],
+  "cidades": [
+    "Belo Horizonte",
+    "Campinas",
+    "Porto Alegre",
+    "Rio de Janeiro",
+    "Sao Paulo"
+  ],
+  "animal": [
+    "acept",
+    "not acept"
+  ],
+  "furniture": [
+    "furnished",
+    "not furnished"
+  ],
+  "limites": {
+    "area": [
+      11.0,
+      1000.0
+    ],
+    "rooms": [
+      1.0,
+      13.0
+    ],
+    "bathroom": [
+      1.0,
+      10.0
+    ],
+    "parking_spaces": [
+      0.0,
+      10.0
+    ],
+    "floor": [
+      0.0,
+      46.0
+    ]
+  },
+  "metricas": {
+    "mae": 1338.2957763671875,
+    "rmse": 2178.025634765625,
+    "r2": 0.5998959541320801,
+    "erro_pct_mediano": 0.2588540900735294,
+    "linhas_treino": 8233,
+    "linhas_teste": 2059
+  }
+}
