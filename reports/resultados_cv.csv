@@ -1,0 +1,9 @@
+cenario,modelo,MAE,RMSE,R2
+com taxas,XGBoost,1240.62,2031.56,0.63
+com taxas,Random Forest,1252.94,2063.5,0.62
+com taxas,Regressão Linear,1534.18,2812.8,0.29
+com taxas,Baseline (mediana),2308.3,3550.53,-0.13
+sem taxas,XGBoost,1333.65,2162.07,0.58
+sem taxas,Random Forest,1385.11,2215.29,0.56
+sem taxas,Regressão Linear,1562.28,2905.92,0.24
+sem taxas,Baseline (mediana),2308.3,3550.53,-0.13
