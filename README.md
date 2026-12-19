@@ -30,7 +30,7 @@ Baseline (mediana): MAE de R$ 2.308 em validação cruzada.
 ```bash
 python -m venv .venv
 .venv\Scripts\activate
-pip install pandas numpy scikit-learn xgboost matplotlib seaborn joblib streamlit jupyter
+pip install -r requirements-dev.txt
 python -c "from sklearn.datasets import fetch_openml; df = fetch_openml(data_id=42688, as_frame=True, parser='liac-arff').frame; df.to_csv('data/raw/imoveis.csv', index=False)"
 python -m src.train
 ```
